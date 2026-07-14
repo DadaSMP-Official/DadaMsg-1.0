@@ -1,0 +1,19 @@
+name: DadaMsg
+version: 1.0.0
+main: it.dadasmp.msg.DadaMsg
+api-version: "1.20"
+author: DadaSMP
+commands:
+  msg:
+    description: Manda un messaggio privato a un player.
+    usage: /msg <player> <messaggio>
+    aliases: [tell, w, whisper, m]
+    permission: dadamsg.use
+  r:
+    description: Rispondi all'ultimo messaggio privato.
+    usage: /r <messaggio>
+    aliases: [reply]
+    permission: dadamsg.use
+permissions:
+  dadamsg.use:
+    default: true
